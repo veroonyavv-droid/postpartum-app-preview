@@ -1,0 +1,24 @@
+{
+  "name": "Restore \u00b7 Pelvic floor & core",
+  "short_name": "Restore",
+  "description": "A gentle 12-week pelvic floor and core programme after birth, 10 minutes a day.",
+  "start_url": "/postpartum-app-preview/app/",
+  "scope": "/postpartum-app-preview/app/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#FBF7F4",
+  "theme_color": "#FBF7F4",
+  "icons": [
+    {
+      "src": "/postpartum-app-preview/app/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/postpartum-app-preview/app/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
